@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Steps to Financing a Volkswagen"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Steps to financing a Volkswagen"
+                subtitle="Choose a model, agree the numbers, sign, drive. That is the whole plot."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;First, pick the car. Everything else is paperwork in service of that decision, not the other way around.&lt;/p&gt;&lt;p&gt;Second, we look at term, rate, and deposit together. If a number does not make sense for how you live, we say so. A longer term can look cheaper per month and cost more overall.&lt;/p&gt;&lt;p&gt;Third, credit and identity checks. They exist to protect both of us. We will tell you what we need before we ask for it.&lt;/p&gt;&lt;p&gt;Fourth, you sign. Then you drive. If something in that sequence feels murky, stop us and ask. A contract you do not understand is not a contract you should sign.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Finance or lease?"
+                subtitle="Not sure which path fits? Start with the questions people ask most."
+                withBackground="false"
+                primaryCtaText="Read FAQs"
+                primaryCtaLink="/content/vw/language-masters/en/financial-services/faqs"
+                primaryCtaExternal="false"
+                secondaryCtaText="Financial services"
+                secondaryCtaLink="/content/vw/language-masters/en/financial-services"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

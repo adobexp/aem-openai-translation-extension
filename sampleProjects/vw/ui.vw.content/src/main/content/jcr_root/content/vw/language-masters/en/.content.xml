@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <!--
+        No cq:isLanguageRoot and no jcr:language here on purpose. TranslationUtils.getLanguageRootLocale
+        trusts jcr:content/jcr:language whenever cq:isLanguageRoot is true, and Create Language Copy copies
+        both properties verbatim. A de copy would therefore still report English, the translation project
+        would be created with source and target both "en", and nothing would ever be translated.
+        AEM derives the locale from the "en" path segment instead.
+    -->
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:cloudserviceconfigs="[/conf/vw/settings/cloudconfigs/translation/translationcfg/openai-sites]"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Volkswagen"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <leadcarousel
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/lead-carousel"
+                ariaLabel="Featured Volkswagen stories"
+                autoplay="{Boolean}true"
+                interval="{Long}7000">
+                <slides jcr:primaryType="nt:unstructured">
+                    <item0
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/lead-carousel/vwca-myvw.webp"
+                        imageAlt="White Volkswagen SUV parked on a forest path surrounded by tall trees, with a person checking a smartwatch"
+                        title="Connection, now in arm's reach."
+                        text="With all-new smartwatch compatibility, the myVW app puts essential controls right on your wrist. Access key features like Remote Start in seconds, without pulling out your phone."
+                        ctaText="Discover myVW"
+                        ctaLink="/content/vw/language-masters/en/owners-and-drivers"
+                        ctaExternal="false"/>
+                    <item1
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/lead-carousel/vwca-tiguan.webp"
+                        imageAlt="Bulldog sitting in the rear seat of a Volkswagen Tiguan"
+                        title="The refined Tiguan."
+                        text="Every inch of the Tiguan is easy on the eyes. From its premium interior to its sleek exterior design."
+                        ctaText="Shop Tiguan"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-tiguan"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                    <item2
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/lead-carousel/vwca-taos.webp"
+                        imageAlt="Rear view of a blue Volkswagen Taos driving along a wet suburban street"
+                        title="The capable Taos."
+                        text="Pack bigger. Park smaller. The Taos delivers SUV practicality in a perfectly compact size."
+                        ctaText="Shop Taos"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-taos"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                </slides>
+            </leadcarousel>
+            <cards_offers
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="Featured finance offers"
+                subtitle="Limited-time offers on select 2026 models."
+                variant="default"
+                withBackground="false">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="2026 Taos" description="&lt;p&gt;Finance from 0.99% for 60 months. Plus VolksSummer Bonus Cash.&lt;/p&gt;" ctaText="Shop Taos" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-taos"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="2026 Tiguan" description="&lt;p&gt;Finance from 0.99% for 60 months on our most refined SUVW.&lt;/p&gt;" ctaText="Shop Tiguan" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-tiguan"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="2026 Atlas" description="&lt;p&gt;Finance at 0% for 60 months. Plus $1,000 Bonus Cash.&lt;/p&gt;" ctaText="Shop Atlas" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-atlas"/>
+                </cardItems>
+            </cards_offers>
+            <cards_awards
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="Our award-winning lineup"
+                subtitle="German engineering recognized for safety and performance."
+                variant="default">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="The 2025 ID. Buzz" description="&lt;p&gt;2025 North American Utility Vehicle of the Year.&lt;/p&gt;" ctaText="Explore" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2025-id-buzz"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="2026 Atlas &amp; Cross Sport" description="&lt;p&gt;5-Star Overall Safety Rating. IIHS TOP SAFETY PICK.&lt;/p&gt;" ctaText="Explore Atlas" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-atlas"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="2026 Golf GTI &amp; R" description="&lt;p&gt;MotorTrend Car of the Year contenders. Hot hatch icons.&lt;/p&gt;" ctaText="Explore GTI" ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-golf-gti"/>
+                </cardItems>
+            </cards_awards>
+            <cta_atlas
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="The all-new 2027 Atlas"
+                subtitle="Our spacious 7-seater, redefined."
+                withBackground="true"
+                primaryCtaText="Discover the all-new Atlas"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/new-2027-atlas"
+                primaryCtaExternal="false"/>
+            <cards_why
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="What makes Volkswagen, Volkswagen"
+                subtitle="There's something for everyone in our SUV lineup.">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="German engineering" description="&lt;p&gt;It's what we're famous for. Say guten tag to German engineering.&lt;/p&gt;"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="Stay connected with myVW" description="&lt;p&gt;Your Volkswagen at your fingertips — including smartwatch controls.&lt;/p&gt;"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="Pre-Paid Maintenance" description="&lt;p&gt;No worries and no fuss. Explore our plans today.&lt;/p&gt;"/>
+                </cardItems>
+            </cards_why>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Take the next steps"
+                subtitle="Explore models, compare, and find your Volkswagen."
+                withBackground="false"
+                primaryCtaText="Explore Our Models"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                primaryCtaExternal="false"
+                secondaryCtaText="Home"
+                secondaryCtaLink="/content/vw/language-masters/en"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

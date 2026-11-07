@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:primaryType="dam:Asset">
+    <jcr:content
+        cq:name="2026-tiguan"
+        cq:parentPath="/content/dam/vw/en/cfm/models"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="Tiguan"
+        contentFragment="{Boolean}true"
+        sling:resourceType="dam/cfm/components/page">
+        <data
+            cq:model="/conf/vw/settings/dam/cfm/models/car-model"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="dam/cfm/components/dcservicepage">
+            <master
+                jcr:primaryType="nt:unstructured"
+                modelName="Tiguan"
+                modelSlug="2026-tiguan"
+                displayTitle="The 2026 Tiguan"
+                tagline="Our most refined SUVW"
+                modelYear="2026"
+                category="SUV"
+                shortBlurb="Our most refined SUVW. Specs shown for the GLOBAL market."
+                longDescription="&lt;p&gt;Discover the 2026 Volkswagen Tiguan — our most refined suvw.&lt;/p&gt;"
+                seatingCapacity="5"
+                horsepower="201 hp"
+                torque="221 lb-ft"
+                transmission="Automatic"
+                fuelOrRange="8.1 / 9.0 L/100km"
+                cargoVolume="2,097 L"
+                marketCode="GLOBAL"
+                jellyImage="/content/dam/vw/global/models/2026/tiguan/jelly.webp"
+                heroImage="/content/dam/vw/global/models/2026/tiguan/hero.webp"
+                primaryCtaLabel="Explore Tiguan"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-tiguan"
+                sortOrder="20"
+                isCurrentLineup="true"/>
+        </data>
+        <metadata
+            dc:title="Tiguan"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+    </jcr:content>
+</jcr:root>

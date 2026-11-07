@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Why Volkswagen"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <leadcarousel
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/lead-carousel"
+                ariaLabel="Why Volkswagen"
+                autoplay="{Boolean}true"
+                interval="{Long}7000">
+                <slides jcr:primaryType="nt:unstructured">
+                    <item0
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/hero-suvw.webp"
+                        imageAlt="Volkswagen SUV on the road"
+                        title="Low total cost of ownership."
+                        text="Owning a Volkswagen costs less than you think. Scheduled maintenance, warranty, and real running costs in one place."
+                        ctaText="See the numbers"
+                        ctaLink="/content/vw/language-masters/en/why-vw/cost-of-ownership"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                    <item1
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/models/2026/golf-gti/hero.webp"
+                        imageAlt="The 2026 Volkswagen Golf GTI"
+                        title="German engineering."
+                        text="It is what we are famous for. Quiet confidence in every kilometre, not a slogan."
+                        ctaText="Explore models"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles"
+                        ctaExternal="false"/>
+                    <item2
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/hero-myvw.webp"
+                        imageAlt="Stay connected with the myVW app"
+                        title="A relationship for life."
+                        text="From first test drive to the last service visit, we aim to be the brand people keep coming back to."
+                        ctaText="Owners and drivers"
+                        ctaLink="/content/vw/language-masters/en/owners-and-drivers"
+                        ctaExternal="false"/>
+                </slides>
+            </leadcarousel>
+            <cards_topics
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="What we stand for"
+                subtitle="The reasons people stay with Volkswagen, without the jargon."
+                variant="default"
+                withBackground="false">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="Total cost of ownership" description="&lt;p&gt;What it really costs to live with a Volkswagen, from fuel to scheduled maintenance.&lt;/p&gt;" ctaText="See the numbers" ctaLink="/content/vw/language-masters/en/why-vw/cost-of-ownership"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="German engineering" description="&lt;p&gt;It is what we are famous for. Quiet confidence in every kilometre, not a slogan.&lt;/p&gt;" ctaText="Explore models" ctaLink="/content/vw/language-masters/en/models/new-vehicles"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="A relationship for life" description="&lt;p&gt;From first test drive to the last service visit, we aim to be the brand people keep coming back to.&lt;/p&gt;" ctaText="Owners and drivers" ctaLink="/content/vw/language-masters/en/owners-and-drivers"/>
+                </cardItems>
+            </cards_topics>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Ready to look closer?"
+                subtitle="See what a Volkswagen actually costs to own."
+                withBackground="true"
+                primaryCtaText="Total cost of ownership"
+                primaryCtaLink="/content/vw/language-masters/en/why-vw/cost-of-ownership"
+                primaryCtaExternal="false"
+                secondaryCtaText="Explore models"
+                secondaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

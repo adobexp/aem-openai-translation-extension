@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:tags="[experience-fragments:variation/web]"
+        cq:template="/conf/adobexp/settings/wcm/templates/xf-web-variation"
+        cq:xfMasterVariation="{Boolean}true"
+        cq:xfVariantType="web"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Site Header"
+        sling:resourceType="adobexp/components/global/pages/xfpage">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <header
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/global/header"
+                enableLanguageSelector="{Boolean}true"
+                defaultTheme="dark"
+                logoDarkAlt="Volkswagen"
+                logoDarkImage="/content/dam/vw/global/brand/logo-vw-dark.svg"
+                logoLightAlt="Volkswagen"
+                logoLightImage="/content/dam/vw/global/brand/logo-vw-light.svg"
+                logoLink="/content/vw/language-masters/en"
+                menuVariant="sidebar"
+                sidebarAccordionExpanded="{Boolean}false"
+                sidebarTitle="Volkswagen">
+                <sidebarMenuItems jcr:primaryType="nt:unstructured">
+                    <item0
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="leaf"
+                        menuLink="/content/vw/language-masters/en/models/new-vehicles"
+                        menuTitle="Models and Offers"/>
+                    <item1
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="leaf"
+                        menuLink="/content/vw/language-masters/en/build-and-price"
+                        menuTitle="Build and Price"/>
+                    <item2
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="leaf"
+                        menuLink="/content/vw/language-masters/en/inventory"
+                        menuTitle="Inventory"/>
+                    <item3
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="container"
+                        menuTitle="Shop Now">
+                        <subMenuItems jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/inventory"
+                                subMenuTitle="Search New and Pre-Owned Inventory"/>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/buyers-guides"
+                                subMenuTitle="Compare"/>
+                            <item2
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/certified-preowned"
+                                subMenuTitle="Why Certified Pre-Owned"/>
+                            <item3
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                                subMenuTitle="Prepaid Maintenance"/>
+                            <item4
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/parts"
+                                subMenuTitle="Shop Merchandise"/>
+                            <item5
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                                subMenuTitle="Warranties and Roadside Assistance"/>
+                        </subMenuItems>
+                    </item3>
+                    <item4
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="container"
+                        menuTitle="Why VW">
+                        <subMenuItems jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/why-vw/cost-of-ownership"
+                                subMenuTitle="Total Cost of Ownership"/>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/about-volkswagen/sponsorships-partners"
+                                subMenuTitle="Our Partners and Sponsorships"/>
+                            <item2
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/about-volkswagen"
+                                subMenuTitle="About Volkswagen"/>
+                            <item3
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/models/new-vehicles"
+                                subMenuTitle="Discover Our Models"/>
+                        </subMenuItems>
+                    </item4>
+                    <item5
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="container"
+                        menuTitle="Financial Services">
+                        <subMenuItems jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services/volkswagen-finance"
+                                subMenuTitle="Steps to Financing a VW"/>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services/volkswagen-protection-plus"
+                                subMenuTitle="Volkswagen Protection Plus®"/>
+                            <item2
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services/vw-insurance"
+                                subMenuTitle="VW Insurance"/>
+                            <item3
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services/end-of-lease"
+                                subMenuTitle="End of Lease"/>
+                            <item4
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services"
+                                subMenuTitle="My Account"/>
+                            <item5
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services"
+                                subMenuTitle="Finance or Lease?"/>
+                            <item6
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/financial-services/faqs"
+                                subMenuTitle="FAQs"/>
+                        </subMenuItems>
+                    </item5>
+                    <item6
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="container"
+                        menuTitle="Owners and Drivers">
+                        <subMenuItems jcr:primaryType="nt:unstructured">
+                            <item0
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="container"
+                                subMenuTitle="About My Vehicle">
+                                <level3MenuItems jcr:primaryType="nt:unstructured">
+                                    <item0
+                                        jcr:primaryType="nt:unstructured"
+                                        level3MenuLink="/content/vw/language-masters/en/owners-and-drivers"
+                                        level3MenuTitle="Owner's Manual and Literature"/>
+                                    <item1
+                                        jcr:primaryType="nt:unstructured"
+                                        level3MenuLink="/content/vw/language-masters/en/owners-and-drivers"
+                                        level3MenuTitle="Warning and Indicator lights"/>
+                                    <item2
+                                        jcr:primaryType="nt:unstructured"
+                                        level3MenuLink="/content/vw/language-masters/en/owners-and-drivers"
+                                        level3MenuTitle="Vehicle Software Updates"/>
+                                    <item3
+                                        jcr:primaryType="nt:unstructured"
+                                        level3MenuLink="/content/vw/language-masters/en/owners-and-drivers/recalls"
+                                        level3MenuTitle="Recalls"/>
+                                </level3MenuItems>
+                            </item0>
+                            <item1
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                                subMenuTitle="Service and Maintenance"/>
+                            <item2
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/parts"
+                                subMenuTitle="Parts, Accessories and Merch"/>
+                            <item3
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                                subMenuTitle="Warranties and Roadside Assistance"/>
+                            <item4
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/models/new-vehicles/2025-id-buzz"
+                                subMenuTitle="Plug&amp;Charge"/>
+                            <item5
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                                subMenuTitle="Tires and Tire Storage"/>
+                            <item6
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/models/new-vehicles/2025-id-buzz"
+                                subMenuTitle="The NACS DC Adapter"/>
+                            <item7
+                                jcr:primaryType="nt:unstructured"
+                                subMenuItemType="leaf"
+                                subMenuLink="/content/vw/language-masters/en/owners-and-drivers"
+                                subMenuTitle="myVW"/>
+                        </subMenuItems>
+                    </item6>
+                    <item7
+                        jcr:primaryType="nt:unstructured"
+                        menuItemType="leaf"
+                        menuLink="/content/vw/language-masters/en/why-vw"
+                        menuTitle="VolksKlub"/>
+                </sidebarMenuItems>
+            </header>
+        </root>
+    </jcr:content>
+</jcr:root>

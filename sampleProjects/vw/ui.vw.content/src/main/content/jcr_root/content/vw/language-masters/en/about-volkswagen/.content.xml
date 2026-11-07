@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="About Volkswagen"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="About Volkswagen"
+                subtitle="A volume car brand with one job: enhance people's lives."/>
+            <cards_topics
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="Who we are"
+                subtitle="A few honest pages about the company behind the cars."
+                variant="default"
+                withBackground="false">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="Contact us" description="&lt;p&gt;Talk to a person. We will point you to the right team.&lt;/p&gt;" ctaText="Get in touch" ctaLink="/content/vw/language-masters/en/about-volkswagen/contact"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="Careers" description="&lt;p&gt;Build things people actually use. Open roles across the organisation.&lt;/p&gt;" ctaText="See careers" ctaLink="/content/vw/language-masters/en/about-volkswagen/careers"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="Partners and sponsorships" description="&lt;p&gt;The people and programmes we stand beside, on equal footing.&lt;/p&gt;" ctaText="Our partners" ctaLink="/content/vw/language-masters/en/about-volkswagen/sponsorships-partners"/>
+                </cardItems>
+            </cards_topics>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Want to talk?"
+                subtitle="A real person, not a maze of menus."
+                withBackground="true"
+                primaryCtaText="Contact us"
+                primaryCtaLink="/content/vw/language-masters/en/about-volkswagen/contact"
+                primaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

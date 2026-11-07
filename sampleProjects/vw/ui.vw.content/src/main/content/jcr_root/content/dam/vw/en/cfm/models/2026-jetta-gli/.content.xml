@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:primaryType="dam:Asset">
+    <jcr:content
+        cq:name="2026-jetta-gli"
+        cq:parentPath="/content/dam/vw/en/cfm/models"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="Jetta GLI"
+        contentFragment="{Boolean}true"
+        sling:resourceType="dam/cfm/components/page">
+        <data
+            cq:model="/conf/vw/settings/dam/cfm/models/car-model"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="dam/cfm/components/dcservicepage">
+            <master
+                jcr:primaryType="nt:unstructured"
+                modelName="Jetta GLI"
+                modelSlug="2026-jetta-gli"
+                displayTitle="The 2026 Jetta GLI"
+                tagline="The iconic sporty sedan"
+                modelYear="2026"
+                category="Performance"
+                shortBlurb="The iconic sporty sedan. Specs shown for the GLOBAL market."
+                longDescription="&lt;p&gt;Discover the 2026 Volkswagen Jetta GLI — the iconic sporty sedan.&lt;/p&gt;"
+                seatingCapacity="5"
+                horsepower="228 hp"
+                torque="258 lb-ft"
+                transmission="Automatic"
+                fuelOrRange="7.8 L/100km combined"
+                cargoVolume="399 L"
+                marketCode="GLOBAL"
+                jellyImage="/content/dam/vw/global/models/2026/jetta-gli/jelly.webp"
+                heroImage="/content/dam/vw/global/models/2026/jetta-gli/hero.webp"
+                primaryCtaLabel="Explore Jetta GLI"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-jetta-gli"
+                sortOrder="80"
+                isCurrentLineup="true"/>
+        </data>
+        <metadata
+            dc:title="Jetta GLI"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+    </jcr:content>
+</jcr:root>

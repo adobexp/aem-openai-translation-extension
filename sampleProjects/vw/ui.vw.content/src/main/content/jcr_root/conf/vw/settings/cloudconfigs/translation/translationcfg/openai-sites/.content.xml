@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:cloudservicename="translation"
+        cq:template="/libs/cq/translation/templates/mt-servicepage"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="OpenAI Sites Translation Integration"
+        sling:resourceType="cq/translation/components/mt-cloudconfig"
+        assets_autoexecuteTranslationWorkflow="{Boolean}true"
+        assets_contentFragmentAssets="translate"
+        assets_defaultCategory="general"
+        assets_defaultTranslationProvider="openai-translation"
+        assets_translateAssets="false"
+        assets_translateMetadata="{Boolean}true"
+        assets_translateTags="false"
+        assets_translationWorkflow="machineTranslation"
+        defaultCategory="general"
+        defaultTranslationProvider="openai-translation"
+        sites_autoexecuteTranslationWorkflow="{Boolean}true"
+        sites_defaultCategory="general"
+        sites_defaultTranslationProvider="openai-translation"
+        sites_translateComponentStrings="false"
+        sites_translateEmbeddedAssets="donottranslate"
+        sites_translateTags="false"
+        sites_translationWorkflow="machineTranslation"/>
+</jcr:root>

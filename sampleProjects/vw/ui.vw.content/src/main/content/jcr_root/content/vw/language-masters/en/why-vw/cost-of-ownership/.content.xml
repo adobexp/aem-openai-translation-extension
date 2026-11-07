@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Total Cost of Ownership"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Total cost of ownership"
+                subtitle="The honest picture: purchase, running costs, maintenance, and residual value."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;A car is not just a monthly payment. Fuel, insurance, scheduled maintenance, and what it is still worth when you are ready to move on all belong in the same conversation.&lt;/p&gt;&lt;p&gt;Volkswagen publishes scheduled-maintenance plans so you can see the work, the intervals, and the cost before you buy. No surprise invoices dressed up as customer care.&lt;/p&gt;&lt;p&gt;If you are comparing models, start with how you actually drive. A compact SUVW like Taos will cost less to run than a seven-seat Atlas. That is not a trick; it is physics.&lt;/p&gt;&lt;p&gt;When you are ready, we will walk through the numbers with you. No pressure, no invented urgency.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="See the lineup"
+                subtitle="Pick a model and we will help you compare running costs."
+                withBackground="false"
+                primaryCtaText="Explore models"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                primaryCtaExternal="false"
+                secondaryCtaText="Back to Why Volkswagen"
+                secondaryCtaLink="/content/vw/language-masters/en/why-vw"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

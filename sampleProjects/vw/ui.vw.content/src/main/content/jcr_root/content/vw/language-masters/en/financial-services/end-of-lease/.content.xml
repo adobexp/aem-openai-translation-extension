@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="End of Lease"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="End of lease"
+                subtitle="The contract ends. The conversation should not."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;A few months before the end date we will write to you. Not to start a countdown clock, but so you have time to choose: return, extend, or move into a new Volkswagen.&lt;/p&gt;&lt;p&gt;Fair wear and tear is not a trick question. We publish what we mean by it. Excess mileage and damage are charged as agreed in the contract you already signed, not as a surprise on collection day.&lt;/p&gt;&lt;p&gt;If you want to keep the car, we will talk residual value and a new agreement. If you want to leave, we will make returning it as ordinary as collecting it was.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Questions about the process?"
+                subtitle="The FAQs cover the details people ask just before handover."
+                withBackground="false"
+                primaryCtaText="Read FAQs"
+                primaryCtaLink="/content/vw/language-masters/en/financial-services/faqs"
+                primaryCtaExternal="false"
+                secondaryCtaText="Financial services"
+                secondaryCtaLink="/content/vw/language-masters/en/financial-services"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

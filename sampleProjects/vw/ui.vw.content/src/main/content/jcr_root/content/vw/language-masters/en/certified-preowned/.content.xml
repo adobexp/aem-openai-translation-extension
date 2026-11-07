@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Why Certified Pre-Owned"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Why Certified Pre-Owned"
+                subtitle="A used Volkswagen that has been through our hands, not just a previous owner's."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;Certified pre-owned means we inspected it, repaired what needed repairing, and stand behind the result with a warranty. It is not a coat of wax and a hopeful description.&lt;/p&gt;&lt;p&gt;You will see the history, the remaining manufacturer cover, and what we added. If a car does not meet the standard, it does not get the badge. That is the entire point of a standard.&lt;/p&gt;&lt;p&gt;If a new car is the better answer for how you drive, we will say so. Certified is for people who want Volkswagen engineering without paying for the first owner.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="See new models too"
+                subtitle="Compare with the current lineup."
+                withBackground="false"
+                primaryCtaText="Explore models"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                primaryCtaExternal="false"
+                secondaryCtaText="Why Volkswagen"
+                secondaryCtaLink="/content/vw/language-masters/en/why-vw"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

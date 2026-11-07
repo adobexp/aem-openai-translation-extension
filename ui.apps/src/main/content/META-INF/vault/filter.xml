@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <!-- replace, so the node type of the configuration pages is corrected on upgrade -->
+    <filter root="/apps/settings/cloudconfigs/translation/openai-translation" mode="replace"/>
+</workspaceFilter>

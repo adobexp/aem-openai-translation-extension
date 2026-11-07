@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Recalls"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Recalls"
+                subtitle="If we need the car back, we will say so in plain language."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;A recall is not a scandal by default. It is us finding a fault, telling you, and fixing it at our cost. Hiding it would be the scandal.&lt;/p&gt;&lt;p&gt;Enter your vehicle identification number on the production site to see open actions. This demonstration page cannot look up a real car. It exists so the explanation can be translated, reviewed, and kept honest.&lt;/p&gt;&lt;p&gt;If you receive a letter, bring the car in. Do not wait for a convenient weekend that never arrives. Safety work is not a suggestion.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Owners and drivers"
+                subtitle="Service and parts sit alongside recalls for a reason."
+                withBackground="false"
+                primaryCtaText="Owners and drivers"
+                primaryCtaLink="/content/vw/language-masters/en/owners-and-drivers"
+                primaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

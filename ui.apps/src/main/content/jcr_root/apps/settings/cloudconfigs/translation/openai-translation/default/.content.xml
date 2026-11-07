@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        jcr:primaryType="cq:PageContent"
+        jcr:title="OpenAI Translator"
+        jcr:description="Endpoint, model, API key and system prompt are set on the &quot;AdobeXP - OpenAI Translator&quot; OSGi configuration. Nothing needs to be entered here."
+        cq:cloudservicename="openai-translation"
+        cq:template="/libs/cq/cloudserviceconfigs/templates/servicepage"
+        sling:resourceSuperType="cq/cloudserviceconfigs/components/configpage"
+        sling:resourceType="cq/cloudserviceconfigs/components/configpage"
+        servicelabel="OpenAI Translator"
+        serviceattribution="Translated with OpenAI"/>
+</jcr:root>

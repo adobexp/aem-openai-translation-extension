@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:primaryType="dam:Asset">
+    <jcr:content
+        cq:name="2026-atlas-cross-sport"
+        cq:parentPath="/content/dam/vw/en/cfm/models"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="Atlas Cross Sport"
+        contentFragment="{Boolean}true"
+        sling:resourceType="dam/cfm/components/page">
+        <data
+            cq:model="/conf/vw/settings/dam/cfm/models/car-model"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="dam/cfm/components/dcservicepage">
+            <master
+                jcr:primaryType="nt:unstructured"
+                modelName="Atlas Cross Sport"
+                modelSlug="2026-atlas-cross-sport"
+                displayTitle="The 2026 Atlas Cross Sport"
+                tagline="Sleek and sporty 5-seater"
+                modelYear="2026"
+                category="SUV"
+                shortBlurb="Sleek and sporty 5-seater. Specs shown for the GLOBAL market."
+                longDescription="&lt;p&gt;Discover the 2026 Volkswagen Atlas Cross Sport — sleek and sporty 5-seater.&lt;/p&gt;"
+                seatingCapacity="5"
+                horsepower="269 hp"
+                torque="273 lb-ft"
+                transmission="Automatic"
+                fuelOrRange="10.7 L/100km combined"
+                cargoVolume="2,171 L"
+                marketCode="GLOBAL"
+                jellyImage="/content/dam/vw/global/models/2026/atlas-cross-sport/jelly.webp"
+                heroImage="/content/dam/vw/global/models/2026/atlas-cross-sport/hero.webp"
+                primaryCtaLabel="Explore Atlas Cross Sport"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-atlas-cross-sport"
+                sortOrder="30"
+                isCurrentLineup="true"/>
+        </data>
+        <metadata
+            dc:title="Atlas Cross Sport"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+    </jcr:content>
+</jcr:root>

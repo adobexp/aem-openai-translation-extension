@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Service and Maintenance"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Service and maintenance"
+                subtitle="Keep the car as calm as the day you collected it."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;Scheduled maintenance exists so small jobs stay small. Oil, filters, inspections: the unglamorous work that lets German engineering stay German engineering.&lt;/p&gt;&lt;p&gt;Bring the car at the interval in the handbook, not when a warning light has already joined the conversation. We would rather see you early than explain a preventable repair.&lt;/p&gt;&lt;p&gt;Ask for the list of jobs before we start. If something extra turns up, we will call you with a price before we do it. That should not feel like a premium service. It should feel like manners.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Parts and accessories"
+                subtitle="Need a replacement, or just a nicer floor mat?"
+                withBackground="false"
+                primaryCtaText="Parts"
+                primaryCtaLink="/content/vw/language-masters/en/owners-and-drivers/parts"
+                primaryCtaExternal="false"
+                secondaryCtaText="Owners and drivers"
+                secondaryCtaLink="/content/vw/language-masters/en/owners-and-drivers"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

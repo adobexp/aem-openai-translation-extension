@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+    jcr:primaryType="cq:Template">
+    <jcr:content
+        cq:scaffolding="/conf/vw/settings/dam/cfm/models/car-model/jcr:content/model"
+        cq:templateType="/conf/global/settings/dam/cfm/models/template-types/model"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Car Model"
+        sling:resourceType="dam/cfm/models/console"
+        status="enabled">
+        <model
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="wcm/scaffolding/components/scaffolding"
+            maxGeneratedNameLength="{Long}50">
+            <cq:dialog
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="cq/gui/components/authoring/dialog">
+                <content
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns">
+                    <items jcr:primaryType="nt:unstructured">
+                        <columns
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="granite/ui/components/coral/foundation/fixedcolumns"
+                            margin="{Boolean}true">
+                            <items jcr:primaryType="nt:unstructured">
+                                <column
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="granite/ui/components/coral/foundation/container">
+                                    <items jcr:primaryType="nt:unstructured">
+                                        <modelName
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Model Name"
+                                            metaType="text-single"
+                                            name="modelName"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <modelSlug
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Model Slug"
+                                            metaType="text-single"
+                                            name="modelSlug"
+                                            valueType="string"/>
+                                        <displayTitle
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Display Title"
+                                            metaType="text-single"
+                                            name="displayTitle"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <tagline
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Tagline"
+                                            metaType="text-single"
+                                            name="tagline"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <modelYear
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Model Year"
+                                            metaType="text-single"
+                                            name="modelYear"
+                                            valueType="string"/>
+                                        <category
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                            fieldLabel="Category"
+                                            metaType="enumeration"
+                                            name="category"
+                                            valueType="string">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <suv
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="SUV"
+                                                    value="SUV"/>
+                                                <performance
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="Performance"
+                                                    value="Performance"/>
+                                                <sedan
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="Sedan"
+                                                    value="Sedan"/>
+                                                <ev
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="EV"
+                                                    value="EV"/>
+                                            </items>
+                                        </category>
+                                        <shortBlurb
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textarea"
+                                            fieldLabel="Short Blurb"
+                                            metaType="text-multi"
+                                            name="shortBlurb"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <longDescription
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="dam/cfm/admin/components/authoring/contenteditor/multieditor"
+                                            fieldLabel="Long Description"
+                                            metaType="text-multi"
+                                            name="longDescription"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <seatingCapacity
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Seating Capacity"
+                                            metaType="text-single"
+                                            name="seatingCapacity"
+                                            valueType="string"/>
+                                        <horsepower
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Horsepower"
+                                            metaType="text-single"
+                                            name="horsepower"
+                                            valueType="string"/>
+                                        <torque
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Torque"
+                                            metaType="text-single"
+                                            name="torque"
+                                            valueType="string"/>
+                                        <transmission
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Transmission"
+                                            metaType="text-single"
+                                            name="transmission"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <fuelOrRange
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Fuel or Range"
+                                            metaType="text-single"
+                                            name="fuelOrRange"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <cargoVolume
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Cargo Volume"
+                                            metaType="text-single"
+                                            name="cargoVolume"
+                                            valueType="string"/>
+                                        <marketCode
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/select"
+                                            fieldLabel="Market Code"
+                                            metaType="enumeration"
+                                            name="marketCode"
+                                            valueType="string">
+                                            <items jcr:primaryType="nt:unstructured">
+                                                <global
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="GLOBAL"
+                                                    value="GLOBAL"/>
+                                                <ca
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="CA"
+                                                    value="CA"/>
+                                                <us
+                                                    jcr:primaryType="nt:unstructured"
+                                                    text="US"
+                                                    value="US"/>
+                                            </items>
+                                        </marketCode>
+                                        <jellyImage
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="dam/cfm/models/editor/components/contentreference"
+                                            fieldLabel="Jelly Image"
+                                            metaType="reference"
+                                            name="jellyImage"
+                                            rootPath="/content/dam"
+                                            valueType="string/reference"/>
+                                        <heroImage
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="dam/cfm/models/editor/components/contentreference"
+                                            fieldLabel="Hero Image"
+                                            metaType="reference"
+                                            name="heroImage"
+                                            rootPath="/content/dam"
+                                            valueType="string/reference"/>
+                                        <primaryCtaLabel
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Primary CTA Label"
+                                            metaType="text-single"
+                                            name="primaryCtaLabel"
+                                            translatable="{Boolean}true"
+                                            valueType="string"/>
+                                        <primaryCtaLink
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/pathfield"
+                                            fieldLabel="Primary CTA Link"
+                                            metaType="text-single"
+                                            name="primaryCtaLink"
+                                            rootPath="/content"
+                                            valueType="string"/>
+                                        <sortOrder
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/textfield"
+                                            fieldLabel="Sort Order"
+                                            metaType="text-single"
+                                            name="sortOrder"
+                                            valueType="string"/>
+                                        <isCurrentLineup
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"
+                                            fieldLabel="Current Lineup"
+                                            metaType="boolean"
+                                            name="isCurrentLineup"
+                                            text="Include in current lineup"
+                                            uncheckedValue="false"
+                                            value="true"
+                                            valueType="boolean"/>
+                                    </items>
+                                </column>
+                            </items>
+                        </columns>
+                    </items>
+                </content>
+            </cq:dialog>
+        </model>
+    </jcr:content>
+</jcr:root>

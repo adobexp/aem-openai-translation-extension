@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Models and offers"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <leadcarousel
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/lead-carousel"
+                ariaLabel="Featured models"
+                autoplay="{Boolean}true"
+                interval="{Long}7000">
+                <slides jcr:primaryType="nt:unstructured">
+                    <item0
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/hero-suvw.webp"
+                        imageAlt="The 2026 Volkswagen Tiguan"
+                        title="The refined Tiguan."
+                        text="Every inch of the Tiguan is easy on the eyes. From its premium interior to its sleek exterior design."
+                        ctaText="Shop Tiguan"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-tiguan"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                    <item1
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/models/2026/taos/hero.webp"
+                        imageAlt="The 2026 Volkswagen Taos"
+                        title="The capable Taos."
+                        text="Pack bigger. Park smaller. The Taos delivers SUV practicality in a perfectly compact size."
+                        ctaText="Shop Taos"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles/2026-taos"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                    <item2
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/idbuzz-hero.webp"
+                        imageAlt="The 2025 Volkswagen ID. Buzz"
+                        title="The 2025 ID. Buzz."
+                        text="North American Utility Vehicle of the Year. Electric, iconic, and ready for the next trip."
+                        ctaText="Explore ID. Buzz"
+                        ctaLink="/content/vw/language-masters/en/models/new-vehicles/2025-id-buzz"
+                        ctaExternal="false"/>
+                </slides>
+            </leadcarousel>
+            <modelgrid
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/product-card-grid"
+                productsFolder="/content/dam/vw/en/cfm/models"
+                detailPageParent="/content/vw/language-masters/en/models/new-vehicles"/>
+            <cta_suvw
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="2026 SUVWs — 3 Years. Worry-free."
+                subtitle="Enjoy up to 3 Years Scheduled Maintenance on all 2026 SUVWs."
+                withBackground="true"
+                primaryCtaText="See SUV lineup"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-taos"
+                primaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

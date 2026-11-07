@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:primaryType="dam:Asset">
+    <jcr:content
+        cq:name="2026-taos"
+        cq:parentPath="/content/dam/vw/en/cfm/models"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="Taos"
+        contentFragment="{Boolean}true"
+        sling:resourceType="dam/cfm/components/page">
+        <data
+            cq:model="/conf/vw/settings/dam/cfm/models/car-model"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="dam/cfm/components/dcservicepage">
+            <master
+                jcr:primaryType="nt:unstructured"
+                modelName="Taos"
+                modelSlug="2026-taos"
+                displayTitle="The 2026 Taos"
+                tagline="Our capable and confident SUVW"
+                modelYear="2026"
+                category="SUV"
+                shortBlurb="Our capable and confident SUVW. Specs shown for the GLOBAL market."
+                longDescription="&lt;p&gt;Discover the 2026 Volkswagen Taos — our capable and confident suvw.&lt;/p&gt;"
+                seatingCapacity="5"
+                horsepower="174 hp"
+                torque="184 lb-ft"
+                transmission="Automatic"
+                fuelOrRange="7.4 FWD / 8.4 4MOTION L/100km"
+                cargoVolume="1,866 L"
+                marketCode="GLOBAL"
+                jellyImage="/content/dam/vw/global/models/2026/taos/jelly.webp"
+                heroImage="/content/dam/vw/global/models/2026/taos/hero.webp"
+                primaryCtaLabel="Explore Taos"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-taos"
+                sortOrder="10"
+                isCurrentLineup="true"/>
+        </data>
+        <metadata
+            dc:title="Taos"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+    </jcr:content>
+</jcr:root>

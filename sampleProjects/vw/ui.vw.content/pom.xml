@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.adobexp</groupId>
+        <artifactId>vw</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>ui.vw.content</artifactId>
+    <packaging>content-package</packaging>
+
+    <name>AdobeXP - UI Volkswagen brochureware content</name>
+    <description>
+        Volkswagen brochureware site (MSM language masters, market live copies,
+        experience fragments, DAM, content fragments) for AdobeXP on AEMaaCS RDE.
+    </description>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.jackrabbit</groupId>
+                <artifactId>filevault-package-maven-plugin</artifactId>
+                <configuration>
+                    <filterSource>src/main/content/META-INF/vault/filter.xml</filterSource>
+                    <properties>
+                        <cloudManagerTarget>none</cloudManagerTarget>
+                    </properties>
+                    <group>com.adobexp</group>
+                    <name>ui.vw.content</name>
+                    <packageType>content</packageType>
+                    <accessControlHandling>merge</accessControlHandling>
+                    <validatorsSettings>
+                        <jackrabbit-filter>
+                            <options>
+                                <validRoots>/conf,/content,/content/experience-fragments,/content/dam</validRoots>
+                            </options>
+                        </jackrabbit-filter>
+                        <jackrabbit-accesscontrol>
+                            <isDisabled>true</isDisabled>
+                        </jackrabbit-accesscontrol>
+                        <jackrabbit-nodetypes>
+                            <options>
+                                <cnds>tccl:aem.cnd</cnds>
+                            </options>
+                        </jackrabbit-nodetypes>
+                        <jackrabbit-packagetype>
+                            <isDisabled>true</isDisabled>
+                        </jackrabbit-packagetype>
+                    </validatorsSettings>
+                    <dependencies>
+                        <dependency>
+                            <groupId>com.adobexp</groupId>
+                            <artifactId>adobexp-aem-quickstart.ui.apps</artifactId>
+                            <version>${adobexp.version}</version>
+                        </dependency>
+                    </dependencies>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>com.day.jcr.vault</groupId>
+                <artifactId>content-package-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.adobexp</groupId>
+            <artifactId>adobexp-aem-quickstart.ui.apps</artifactId>
+            <version>${adobexp.version}</version>
+            <type>zip</type>
+        </dependency>
+        <dependency>
+            <groupId>com.adobe.aem</groupId>
+            <artifactId>uber-jar</artifactId>
+            <version>${uber-jar.version}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+</project>

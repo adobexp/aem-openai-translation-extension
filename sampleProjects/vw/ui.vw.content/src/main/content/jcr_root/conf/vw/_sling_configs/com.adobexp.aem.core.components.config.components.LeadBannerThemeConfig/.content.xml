@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="sling:Folder"
+    darkLeadBannerGradientStart="#001e50"
+    darkLeadBannerGradientStop25="#00337d"
+    darkLeadBannerGradientStop50="#00539f"
+    darkLeadBannerGradientStop75="#0077c0"
+    darkLeadBannerGradientEnd="#0099da"
+    lightLeadBannerGradientStart="#ffffff"
+    lightLeadBannerGradientStop25="#eaf5fc"
+    lightLeadBannerGradientStop50="#d6ecf9"
+    lightLeadBannerGradientStop75="#bfe2f6"
+    lightLeadBannerGradientEnd="#9ed6f2"/>

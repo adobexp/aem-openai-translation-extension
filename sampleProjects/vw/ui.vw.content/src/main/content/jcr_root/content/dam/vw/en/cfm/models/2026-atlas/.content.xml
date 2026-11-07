@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:primaryType="dam:Asset">
+    <jcr:content
+        cq:name="2026-atlas"
+        cq:parentPath="/content/dam/vw/en/cfm/models"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="Atlas"
+        contentFragment="{Boolean}true"
+        sling:resourceType="dam/cfm/components/page">
+        <data
+            cq:model="/conf/vw/settings/dam/cfm/models/car-model"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="dam/cfm/components/dcservicepage">
+            <master
+                jcr:primaryType="nt:unstructured"
+                modelName="Atlas"
+                modelSlug="2026-atlas"
+                displayTitle="The 2026 Atlas"
+                tagline="Super spacious 7-seater"
+                modelYear="2026"
+                category="SUV"
+                shortBlurb="Super spacious 7-seater. Specs shown for the GLOBAL market."
+                longDescription="&lt;p&gt;Discover the 2026 Volkswagen Atlas — super spacious 7-seater.&lt;/p&gt;"
+                seatingCapacity="7"
+                horsepower="269 hp"
+                torque="273 lb-ft"
+                transmission="Automatic"
+                fuelOrRange="10.8 L/100km combined"
+                cargoVolume="2,741 L"
+                marketCode="GLOBAL"
+                jellyImage="/content/dam/vw/global/models/2026/atlas/jelly.webp"
+                heroImage="/content/dam/vw/global/models/2026/atlas/hero.webp"
+                primaryCtaLabel="Explore Atlas"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles/2026-atlas"
+                sortOrder="40"
+                isCurrentLineup="true"/>
+        </data>
+        <metadata
+            dc:title="Atlas"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+    </jcr:content>
+</jcr:root>

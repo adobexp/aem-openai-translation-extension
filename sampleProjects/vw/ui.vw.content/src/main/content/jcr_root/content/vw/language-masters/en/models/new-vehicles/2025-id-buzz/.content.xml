@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="ID. Buzz"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <cardetail
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/product-detail"
+                fragmentPath="/content/dam/vw/en/cfm/models/2025-id-buzz"/>
+            <cta_back
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Explore more models"
+                subtitle="Compare the full Volkswagen lineup."
+                withBackground="false"
+                primaryCtaText="All models"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                primaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

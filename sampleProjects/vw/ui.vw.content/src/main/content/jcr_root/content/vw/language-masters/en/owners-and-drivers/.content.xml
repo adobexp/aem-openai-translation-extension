@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Owners and Drivers"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <leadcarousel
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/lead-carousel"
+                ariaLabel="Owners and drivers"
+                autoplay="{Boolean}true"
+                interval="{Long}7000">
+                <slides jcr:primaryType="nt:unstructured">
+                    <item0
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/hero-myvw.webp"
+                        imageAlt="Stay connected with the myVW app"
+                        title="Connection, now in arm's reach."
+                        text="The myVW app puts essential controls on your wrist. Remote Start, lock, and vehicle status without pulling out your phone."
+                        ctaText="Discover myVW"
+                        ctaLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                        ctaExternal="false"/>
+                    <item1
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/hero-suvw.webp"
+                        imageAlt="Volkswagen service and maintenance"
+                        title="Service without the mystery."
+                        text="Scheduled work, honest intervals, and what a visit actually involves."
+                        ctaText="Service"
+                        ctaLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                        ctaExternal="false"
+                        promoLeftValue="3"
+                        promoLeftLabel="Years scheduled maintenance"
+                        promoRightValue="4"
+                        promoRightLabel="Year warranty"/>
+                    <item2
+                        jcr:primaryType="nt:unstructured"
+                        imagePath="/content/dam/vw/global/homepage/all-models-jelly.webp"
+                        imageAlt="Volkswagen models lineup"
+                        title="Parts, accessories and merch."
+                        text="The piece you need, and the piece you just want."
+                        ctaText="Parts"
+                        ctaLink="/content/vw/language-masters/en/owners-and-drivers/parts"
+                        ctaExternal="false"/>
+                </slides>
+            </leadcarousel>
+            <cards_topics
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/cards"
+                gridVariant="3"
+                title="Looking after your Volkswagen"
+                subtitle="The useful pages, in one place."
+                variant="default"
+                withBackground="false">
+                <cardItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" itemTitle="Service and maintenance" description="&lt;p&gt;Scheduled work, honest intervals, and what a visit actually involves.&lt;/p&gt;" ctaText="Service" ctaLink="/content/vw/language-masters/en/owners-and-drivers/service"/>
+                    <item1 jcr:primaryType="nt:unstructured" itemTitle="Parts, accessories and merch" description="&lt;p&gt;The piece you need, and the piece you just want.&lt;/p&gt;" ctaText="Parts" ctaLink="/content/vw/language-masters/en/owners-and-drivers/parts"/>
+                    <item2 jcr:primaryType="nt:unstructured" itemTitle="Recalls" description="&lt;p&gt;If we need you to bring the car in, we will say so clearly.&lt;/p&gt;" ctaText="Recalls" ctaLink="/content/vw/language-masters/en/owners-and-drivers/recalls"/>
+                </cardItems>
+            </cards_topics>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Need a service?"
+                subtitle="Book the work. Skip the mystery."
+                withBackground="true"
+                primaryCtaText="Service and maintenance"
+                primaryCtaLink="/content/vw/language-masters/en/owners-and-drivers/service"
+                primaryCtaExternal="false"
+                secondaryCtaText="Explore models"
+                secondaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

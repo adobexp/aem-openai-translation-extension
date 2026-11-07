@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    xmlns:cq="http://www.day.com/jcr/cq/1.0"
+    jcr:primaryType="cq:Page">
+    <!--
+        Translation cloud configuration collection for the "openai-translation" provider, shaped like
+        AEM's own /libs/settings/cloudconfigs/translation/msft-translation service page.
+
+        Two separate pieces of AEM read this tree:
+
+        1. TranslationCloudConfigUtil takes the last segment of the connector's service cloud config root
+           path and resolves the "cloudconfigs/translation/<segment>" context aware configuration
+           collection. If the collection has no child, addConfigFromProvider dereferences null and the
+           Prepare Translation Project workflow step fails.
+
+        2. The Translation Project "Advanced" tab asks TranslationSupportServlet for the cloudConfigList of
+           the provider's root path and hides any provider whose list comes back empty. That servlet
+           adapts each child to com.day.cq.wcm.webservicesupport.Configuration, which only works for a
+           cq:Page carrying cq:cloudservicename, so the child below has to be a real configuration page
+           rather than a plain folder.
+
+        Neither piece needs credentials. The endpoint, model, API key and system prompt all live on the
+        "AdobeXP - OpenAI Translator" OSGi configuration, and the connector ignores the configuration path
+        AEM hands it.
+    -->
+    <jcr:content
+        jcr:primaryType="cq:PageContent"
+        jcr:title="OpenAI Translator"
+        jcr:description="Translation cloud configuration collection for the OpenAI Translator connector."
+        sling:resourceType="cq/cloudserviceconfigs/components/servicepage"
+        cq:template="/libs/cq/cloudserviceconfigs/templates/servicepage"
+        configsPath="[/apps/settings/cloudconfigs/translation/openai-translation,/conf/global/settings/cloudconfigs/translation/openai-translation]"
+        defaultName="openai-translation"
+        mergeList="true"/>
+    <default/>
+</jcr:root>

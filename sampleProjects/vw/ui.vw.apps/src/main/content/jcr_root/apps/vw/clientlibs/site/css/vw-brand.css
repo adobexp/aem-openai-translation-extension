@@ -1,0 +1,192 @@
+/*
+ * Volkswagen webfonts and product-component overrides.
+ * Fonts captured from https://www.vw.ca/en.html for the AEM translation connector sample site.
+ */
+
+@font-face {
+  font-family: 'vw-head';
+  font-weight: 200;
+  font-display: swap;
+  src: url('../resources/fonts/vwhead-light.woff2') format('woff2'),
+       url('../resources/fonts/vwhead-light.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'vw-head';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../resources/fonts/vwhead-regular.woff2') format('woff2'),
+       url('../resources/fonts/vwhead-regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'vw-head';
+  font-weight: 700;
+  font-display: swap;
+  src: url('../resources/fonts/vwhead-bold.woff2') format('woff2'),
+       url('../resources/fonts/vwhead-bold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'vw-text';
+  font-weight: 400;
+  font-display: swap;
+  src: url('../resources/fonts/vwtext-regular.woff2') format('woff2'),
+       url('../resources/fonts/vwtext-regular.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'vw-text';
+  font-weight: 700;
+  font-display: swap;
+  src: url('../resources/fonts/vwtext-bold.woff2') format('woff2'),
+       url('../resources/fonts/vwtext-bold.woff') format('woff');
+}
+
+h1, h2, h3 {
+  font-family: var(--site-heading-font-family, 'vw-head', 'Segoe UI', Arial, sans-serif);
+}
+
+.product-detail {
+  color: var(--standard-primary-site-text-color, #1b2236);
+  background: var(--site-body-bg, #f6f5f2);
+}
+
+.product-detail__eyebrow,
+.product-detail__title,
+.product-detail__specs dt {
+  color: var(--main-theme-color, #001e50);
+}
+
+.product-detail__title {
+  font-family: var(--site-heading-font-family, 'vw-head', 'Segoe UI', Arial, sans-serif);
+}
+
+.product-detail__tagline {
+  color: var(--standard-secondary-site-text-color, #484e5f);
+}
+
+.product-detail__blurb,
+.product-detail__description {
+  color: var(--standard-primary-site-text-color, #1b2236);
+}
+
+.product-detail__cta-link {
+  background: var(--main-theme-color, #001e50);
+  color: #ffffff;
+  font-family: var(--site-font-family, 'vw-text', 'Segoe UI', Arial, sans-serif);
+}
+
+.product-detail__cta-link:hover {
+  background: var(--vw-active-blue, #0040c5);
+}
+
+.product-card-grid {
+  background: var(--site-body-bg, #f6f5f2);
+}
+
+.product-card-grid__meta,
+.product-card-grid__title {
+  color: var(--main-theme-color, #001e50);
+}
+
+.product-card-grid__title {
+  font-family: var(--site-heading-font-family, 'vw-head', 'Segoe UI', Arial, sans-serif);
+}
+
+.product-card-grid__tagline {
+  color: var(--standard-secondary-site-text-color, #484e5f);
+}
+
+.product-card-grid__cta {
+  font-family: var(--site-font-family, 'vw-text', 'Segoe UI', Arial, sans-serif);
+}
+
+.lead-carousel__title,
+.lead-carousel__promo-value {
+  font-family: var(--site-heading-font-family, 'vw-head', 'Segoe UI', Arial, sans-serif);
+}
+
+.lead-carousel__text,
+.lead-carousel__cta,
+.lead-carousel__promo-label {
+  font-family: var(--site-font-family, 'vw-text', 'Segoe UI', Arial, sans-serif);
+}
+
+/*
+ * vw.ca top bar is Models and Offers, Build and Price, Inventory.
+ * Sidebar accordion groups stay in the drawer, not cloned into the header strip.
+ */
+.header[data-menu-variant="sidebar"] .header__topnav-item--has-dropdown {
+  display: none;
+}
+
+/*
+ * AdobeXP Text renders as unstyled .cmp-text (no component CSS).
+ * Give VW body copy the same reading measure and theme colours as Prose,
+ * without changing the AdobeXP component.
+ */
+.cmp-text {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+  box-sizing: border-box;
+  font-family: var(--site-font-family, 'vw-text', 'Segoe UI', Arial, sans-serif);
+  color: var(--standard-secondary-site-text-color, #484e5f);
+}
+
+.cmp-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--standard-secondary-site-text-color, #484e5f);
+  margin: 0 0 1rem;
+}
+
+.cmp-text p:last-child {
+  margin-bottom: 0;
+}
+
+.cmp-text h2,
+.cmp-text h3 {
+  font-family: var(--site-heading-font-family, 'vw-head', 'Segoe UI', Arial, sans-serif);
+  color: var(--standard-primary-site-text-color, #1b2236);
+}
+
+.cmp-text h2 {
+  font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+  font-weight: 600;
+  margin: 2rem 0 1rem;
+}
+
+.cmp-text h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.cmp-text ul,
+.cmp-text ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+  color: var(--standard-secondary-site-text-color, #484e5f);
+}
+
+.cmp-text li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.cmp-text a {
+  color: var(--main-theme-color, #001e50);
+  text-decoration: none;
+}
+
+.cmp-text a:hover {
+  text-decoration: underline;
+}
+
+.cmp-text strong,
+.cmp-text b {
+  color: var(--standard-primary-site-text-color, #1b2236);
+  font-weight: 600;
+}

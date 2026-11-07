@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Buyer's Guides"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Buyer's guides"
+                subtitle="Help choosing a Volkswagen, written for humans who have other things to do."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;Start with how many people and how much stuff. An ID. Buzz is a different animal from a Golf GTI, and pretending otherwise wastes everyone's afternoon.&lt;/p&gt;&lt;p&gt;Then look at how you pay. Finance, lease, or cash each change the monthly figure and the long-term cost. Our financial services pages walk through that without a script.&lt;/p&gt;&lt;p&gt;Finally, sit in the car. Screenshots lie. Test drives do not. Book one when you are ready, not when a countdown banner tells you to.&lt;/p&gt;&lt;p&gt;These guides are representative content for the proof of concept. Production would add model-by-model comparisons. The tone would stay the same: useful, short, and a little dry on purpose.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Ready to look?"
+                subtitle="The current lineup, without the hard sell."
+                withBackground="false"
+                primaryCtaText="Explore models"
+                primaryCtaLink="/content/vw/language-masters/en/models/new-vehicles"
+                primaryCtaExternal="false"
+                secondaryCtaText="Why Volkswagen"
+                secondaryCtaLink="/content/vw/language-masters/en/why-vw"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

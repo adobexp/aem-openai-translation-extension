@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:tags="[experience-fragments:variation/web]"
+        cq:template="/conf/adobexp/settings/wcm/templates/xf-web-variation"
+        cq:xfMasterVariation="{Boolean}true"
+        cq:xfVariantType="web"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Site Footer"
+        sling:resourceType="adobexp/components/global/pages/xfpage">
+        <root
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <footer
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/global/footer"
+                copyrightText="© Volkswagen Group 2026"
+                footerHeading="Volkswagen"
+                footerLead="Discover our SUVs, performance cars, and electric lineup."
+                mainMenuTitle="Find your Volkswagen"
+                usefulMenuTitle="Shopping Tools">
+                <mainMenuItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" menuItemExternal="false" menuItemLink="/content/vw/language-masters/en/models/new-vehicles" menuItemTitle="Explore Our Models"/>
+                    <item1 jcr:primaryType="nt:unstructured" menuItemExternal="false" menuItemLink="/content/vw/language-masters/en/models/new-vehicles/2026-atlas" menuItemTitle="Atlas Family"/>
+                    <item2 jcr:primaryType="nt:unstructured" menuItemExternal="false" menuItemLink="/content/vw/language-masters/en/models/new-vehicles/2025-id-buzz" menuItemTitle="ID. Buzz"/>
+                </mainMenuItems>
+                <usefulMenuItems jcr:primaryType="nt:unstructured">
+                    <item0 jcr:primaryType="nt:unstructured" usefulItemExternal="false" usefulItemLink="/content/vw/language-masters/en" usefulItemTitle="Home"/>
+                    <item1 jcr:primaryType="nt:unstructured" usefulItemExternal="false" usefulItemLink="/content/vw/language-masters/en/models/new-vehicles" usefulItemTitle="Models and Offers"/>
+                    <item2 jcr:primaryType="nt:unstructured" usefulItemExternal="true" usefulItemLink="https://www.vw.ca/en.html" usefulItemTitle="vw.ca"/>
+                </usefulMenuItems>
+            </footer>
+        </root>
+    </jcr:content>
+</jcr:root>

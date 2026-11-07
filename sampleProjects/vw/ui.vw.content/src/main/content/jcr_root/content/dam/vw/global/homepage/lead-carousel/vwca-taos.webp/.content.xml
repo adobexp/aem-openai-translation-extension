@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:dam="http://www.day.com/dam/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:mix="http://www.jcp.org/jcr/mix/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:dc="http://purl.org/dc/elements/1.1/"
+    jcr:mixinTypes="[mix:referenceable]"
+    jcr:primaryType="dam:Asset"
+    jcr:uuid="7566a6c9-54e9-4b0d-8a07-29b9cdbeb74c">
+    <jcr:content
+        dam:assetState="unprocessed"
+        jcr:lastModified="{Date}2026-08-26T00:00:00.000+01:00"
+        jcr:lastModifiedBy="admin"
+        jcr:primaryType="dam:AssetContent"
+        jcr:title="vw.ca homepage Taos carousel">
+        <metadata
+            dam:size="{Long}83772"
+            dc:format="image/webp"
+            dc:title="vw.ca homepage Taos carousel"
+            jcr:mixinTypes="[cq:Taggable]"
+            jcr:primaryType="nt:unstructured"/>
+        <related jcr:primaryType="nt:unstructured"/>
+        <renditions jcr:primaryType="nt:folder"/>
+    </jcr:content>
+</jcr:root>

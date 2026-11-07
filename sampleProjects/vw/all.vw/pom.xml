@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.adobexp</groupId>
+        <artifactId>vw</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>all.vw</artifactId>
+    <packaging>content-package</packaging>
+    <name>AdobeXP - Volkswagen All</name>
+    <description>
+        Container package embedding the Volkswagen apps and content packages.
+    </description>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.jackrabbit</groupId>
+                <artifactId>filevault-package-maven-plugin</artifactId>
+                <extensions>true</extensions>
+                <configuration>
+                    <group>com.adobexp</group>
+                    <name>all.vw</name>
+                    <packageType>container</packageType>
+                    <skipSubPackageValidation>true</skipSubPackageValidation>
+                    <embeddeds>
+                        <embedded>
+                            <groupId>com.adobexp</groupId>
+                            <artifactId>ui.vw.apps</artifactId>
+                            <type>zip</type>
+                            <target>/apps/vw-packages/application/install</target>
+                        </embedded>
+                        <embedded>
+                            <groupId>com.adobexp</groupId>
+                            <artifactId>ui.vw.content</artifactId>
+                            <type>zip</type>
+                            <target>/apps/vw-packages/content/install</target>
+                        </embedded>
+                    </embeddeds>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>com.day.jcr.vault</groupId>
+                <artifactId>content-package-maven-plugin</artifactId>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.adobexp</groupId>
+            <artifactId>ui.vw.apps</artifactId>
+            <version>${project.version}</version>
+            <type>zip</type>
+        </dependency>
+        <dependency>
+            <groupId>com.adobexp</groupId>
+            <artifactId>ui.vw.content</artifactId>
+            <version>${project.version}</version>
+            <type>zip</type>
+        </dependency>
+    </dependencies>
+</project>

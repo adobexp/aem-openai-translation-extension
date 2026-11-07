@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.adobexp</groupId>
+        <artifactId>aem-openai-translation-extension</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>aem-openai-translation-extension.ui.apps.structure</artifactId>
+    <packaging>content-package</packaging>
+
+    <name>AdobeXP - AEM OpenAI Translation Extension Repository Structure</name>
+    <description>
+        Empty package defining the repository structure the code packages of this project deploy into.
+    </description>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.jackrabbit</groupId>
+                <artifactId>filevault-package-maven-plugin</artifactId>
+                <configuration>
+                    <properties>
+                        <cloudManagerTarget>none</cloudManagerTarget>
+                    </properties>
+                    <filters>
+                        <filter>
+                            <root>/apps</root>
+                        </filter>
+                        <filter>
+                            <root>/apps/${package.appsPath}</root>
+                        </filter>
+                        <filter>
+                            <root>/apps/${package.appsPath}-packages</root>
+                        </filter>
+                        <filter>
+                            <root>/apps/settings</root>
+                        </filter>
+                        <filter>
+                            <root>/apps/settings/cloudconfigs</root>
+                        </filter>
+                        <filter>
+                            <root>/apps/settings/cloudconfigs/translation</root>
+                        </filter>
+                    </filters>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

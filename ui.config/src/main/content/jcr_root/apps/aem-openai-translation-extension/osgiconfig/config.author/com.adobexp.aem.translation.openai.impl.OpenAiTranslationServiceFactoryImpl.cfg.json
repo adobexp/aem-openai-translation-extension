@@ -1,0 +1,24 @@
+{
+  "serviceLabel": "OpenAI Translator",
+  "serviceAttribution": "Translated with OpenAI",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "model": "openai/gpt-5.6-sol",
+  "apiKey": "REPLACE_WITH_YOUR_OPENROUTER_API_KEY",
+  "maxBatchSize": 20,
+  "maxBatchChars": 12000,
+  "sendTemperature": false,
+  "temperature": "0.2",
+  "connectTimeout": 15000,
+  "socketTimeout": 180000,
+  "retryAttempts": 3,
+  "appTitle": "AEM OpenAI Translation Extension",
+  "logContent": true,
+  "localePrompts": [
+    "de=Address the reader with the formal \"Sie\". Use German automotive vocabulary as used in Germany, for example \"Probefahrt\" rather than a literal rendering of \"test drive\".",
+    "fr=Address the reader with the formal \"vous\". Follow French typographic spacing before :, ;, ! and ?, and use French automotive vocabulary such as \"essai routier\".",
+    "es=Address the reader with the formal \"usted\". Use peninsular Spanish spelling and automotive vocabulary such as \"prueba de conducci\u00f3n\"."
+  ],
+  "categoryPrompts": [
+    "general=Favour clear everyday vocabulary over marketing jargon, and keep headlines short enough to fit the original layout."
+  ]
+}

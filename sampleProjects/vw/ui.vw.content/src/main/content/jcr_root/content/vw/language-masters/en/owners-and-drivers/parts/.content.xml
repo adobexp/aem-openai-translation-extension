@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Parts, Accessories and Merch"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="Parts, accessories and merch"
+                subtitle="The genuine part when it matters, the extra when you want it."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;Use genuine Volkswagen parts where safety or software is involved: brakes, sensors, lighting, battery systems. Imitation parts can be cheaper on the invoice and expensive on the road.&lt;/p&gt;&lt;p&gt;Accessories are different. Floor mats, roof bars, cabin gadgets: choose what you will actually use. We will not upsell a lifestyle you do not have.&lt;/p&gt;&lt;p&gt;Merchandise is fun and optional. A good car does not need a hoodie to prove it. A good hoodie does not need a disclaimer.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Back to owners"
+                subtitle="Service, parts, and recalls in one place."
+                withBackground="false"
+                primaryCtaText="Owners and drivers"
+                primaryCtaLink="/content/vw/language-masters/en/owners-and-drivers"
+                primaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>

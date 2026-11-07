@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:dam="http://www.day.com/dam/1.0"
+    jcr:primaryType="sling:OrderedFolder"
+    jcr:title="German"
+    sling:resourceType="sling:OrderedFolder">
+    <jcr:content
+        cq:cloudserviceconfigs="[/conf/vw/settings/cloudconfigs/translation/translationcfg/openai-sites]"
+        cq:conf="/conf/vw"
+        cq:isLanguageRoot="{Boolean}true"
+        jcr:language="de"
+        jcr:mixinTypes="[mix:language]"
+        jcr:primaryType="nt:unstructured"
+        jcr:title="German"/>
+</jcr:root>

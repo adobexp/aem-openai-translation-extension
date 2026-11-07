@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="sling:Folder"
+    darkCardsBg="#1b2236"
+    lightCardsBg="#ffffff"
+    darkCardsMutedBg="linear-gradient(180deg, #001e50 0%, var(--site-body-bg) 100%)"
+    lightCardsMutedBg="#f6f5f2"
+    darkCardsItemBg="#293043"
+    lightCardsItemBg="#ffffff"
+    darkCardsItemBorder="rgba(255, 255, 255, 0.12)"
+    lightCardsItemBorder="rgba(0, 30, 80, 0.12)"
+    darkCardsItemIconBg="rgba(255, 255, 255, 0.06)"
+    lightCardsItemIconBg="rgba(0, 30, 80, 0.04)"/>

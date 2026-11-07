@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:lastModified="{Date}2026-08-27T12:00:00.000+01:00" cq:lastModifiedBy="admin"
+        cq:conf="/conf/vw"
+        cq:designPath="/apps/settings/wcm/designs/adobexp"
+        cq:template="/conf/adobexp/settings/wcm/templates/single-zone-content-page"
+        jcr:language="en"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Financial Services FAQs"
+        sling:resourceType="adobexp/components/structure/page">
+        <main-content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="adobexp/components/container"
+            layout="responsiveGrid">
+            <pageheader
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/page-header"
+                title="FAQs"
+                subtitle="The questions people actually ask, answered without a brochure voice."/>
+            <text
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/text"
+                text="&lt;p&gt;Should I finance or lease? Finance if you want to own the car at the end. Lease if you want a fixed term, a fixed monthly figure, and the option to walk away. Neither is morally superior.&lt;/p&gt;&lt;p&gt;Can I settle early? Usually yes. There may be an early-settlement figure. Ask for it in writing before you decide.&lt;/p&gt;&lt;p&gt;What happens if my circumstances change? Tell us early. Payment holidays, term changes, and returning a car are all easier when nobody is pretending the problem will vanish.&lt;/p&gt;&lt;p&gt;Is this legal advice? No. It is plain-language guidance for a demonstration site. Your agreement is the document that counts.&lt;/p&gt;"
+                textIsRich="true"/>
+            <cta_next
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="adobexp/components/content/call-to-action"
+                title="Talk to someone"
+                subtitle="A person will always beat a FAQ when the situation is yours."
+                withBackground="false"
+                primaryCtaText="Contact us"
+                primaryCtaLink="/content/vw/language-masters/en/about-volkswagen/contact"
+                primaryCtaExternal="false"
+                secondaryCtaText="Financial services"
+                secondaryCtaLink="/content/vw/language-masters/en/financial-services"
+                secondaryCtaExternal="false"/>
+        </main-content>
+    </jcr:content>
+</jcr:root>
